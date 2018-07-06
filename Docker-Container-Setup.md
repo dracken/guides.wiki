@@ -207,7 +207,7 @@ Up to this point, the ember app is ready to commit and push to a Git repository,
 With a freshly-cloned copy of the project, you'll want to fire it up. Remember that it may take a little while for the NPM/bower dependencies to install upon the first run:
 
 ```bash
-docker-compose up -d && docker attach myemberapp_web_1
+docker-compose up -d && docker attach ember-test_web_1
 ```
 
 You'll want to see it in action at [http://localhost:4200](http://localhost:4200) :)
